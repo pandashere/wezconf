@@ -1,0 +1,69 @@
+<h2>赛博朋克主方向</h2>
+<p class="subtitle">你已经选了 A。再收窄一点：你想要哪种赛博气质？</p>
+
+<div class="cards">
+  <div class="card" data-choice="neon-city" onclick="toggleSelect(this)">
+    <div class="card-image">
+      <div class="mockup">
+        <div class="mockup-header">Neon City</div>
+        <div class="mockup-body" style="background:linear-gradient(135deg,#090014,#14002f 45%,#041527);min-height:220px;padding:18px;position:relative;overflow:hidden;">
+          <div style="position:absolute;inset:0;background:radial-gradient(circle at 20% 20%,rgba(255,0,153,.28),transparent 28%),radial-gradient(circle at 80% 30%,rgba(0,234,255,.22),transparent 26%),radial-gradient(circle at 55% 75%,rgba(108,92,231,.22),transparent 22%);"></div>
+          <div style="position:relative;border:1px solid rgba(0,234,255,.45);box-shadow:0 0 16px rgba(0,234,255,.25), inset 0 0 16px rgba(255,0,153,.12);border-radius:10px;padding:14px;color:#d9f7ff;background:rgba(7,15,26,.72);font-family:monospace;">
+            <div style="color:#00eaff;text-shadow:0 0 8px rgba(0,234,255,.6);">user@neon-city</div>
+            <div style="margin-top:10px;color:#ff62c7;">▌deploy --target skyline</div>
+            <div style="margin-top:10px;color:#d5dbff;">latency: <span style="color:#7ef9ff;">12ms</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>霓虹夜城</h3>
+      <p>高对比、强发光、粉蓝撞色，存在感最强。</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="hologlass" onclick="toggleSelect(this)">
+    <div class="card-image">
+      <div class="mockup">
+        <div class="mockup-header">Holo Glass</div>
+        <div class="mockup-body" style="background:linear-gradient(160deg,#050816,#0f1731 55%,#111029);min-height:220px;padding:18px;position:relative;overflow:hidden;">
+          <div style="position:absolute;inset:0;background:linear-gradient(120deg,rgba(0,255,240,.08),transparent 35%,rgba(255,0,153,.08) 65%,transparent 100%);"></div>
+          <div style="position:relative;border:1px solid rgba(255,255,255,.16);backdrop-filter:blur(6px);box-shadow:0 0 24px rgba(96,114,255,.15);border-radius:14px;padding:14px;color:#eaf2ff;background:rgba(255,255,255,.06);font-family:monospace;">
+            <div style="display:flex;justify-content:space-between;color:#7ef9ff;"><span>session</span><span>gpu</span></div>
+            <div style="margin-top:14px;color:#f5f7ff;font-size:22px;letter-spacing:.06em;">SYSTEM READY</div>
+            <div style="margin-top:10px;color:#b6c2ff;">subtle glow • glass layer • clean cyber</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>全息玻璃</h3>
+      <p>科技感更高级，发光克制，适合长期使用。</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="deep-violet" onclick="toggleSelect(this)">
+    <div class="card-image">
+      <div class="mockup">
+        <div class="mockup-header">Deep Violet</div>
+        <div class="mockup-body" style="background:linear-gradient(180deg,#06020f,#12051f 42%,#090c1d);min-height:220px;padding:18px;position:relative;overflow:hidden;">
+          <div style="position:absolute;inset:0;background:radial-gradient(circle at 50% 0%,rgba(179,71,255,.26),transparent 35%),radial-gradient(circle at 15% 80%,rgba(0,209,255,.14),transparent 22%);"></div>
+          <div style="position:relative;border-left:3px solid #9d4edd;padding:12px 14px;background:rgba(10,9,22,.74);color:#e9dcff;font-family:monospace;box-shadow:inset 0 0 20px rgba(157,78,221,.12);">
+            <div style="color:#c77dff;">$ cargo run --release</div>
+            <div style="margin-top:10px;color:#f8f9ff;">Compiling visual engine...</div>
+            <div style="margin-top:10px;color:#7bdff6;">done in 4.2s</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>紫域深空</h3>
+      <p>更沉浸、更暗、更酷，夜用观感最好。</p>
+    </div>
+  </div>
+</div>
+
+<div class="section" style="margin-top:24px;">
+  <div class="label">建议</div>
+  <p>如果你想要“炫酷但不容易腻”，我推荐先从 <strong>全息玻璃</strong> 或 <strong>紫域深空</strong> 出发，再给它补一点霓虹强调色。</p>
+</div>

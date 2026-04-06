@@ -1,0 +1,84 @@
+<h2>Fusion Luxe v2</h2>
+<p class="subtitle">当前修订方向：顶部融合 + 轻奢标签造型 + active pane 中间值强化</p>
+
+<div class="section">
+  <div class="label">预期观感</div>
+  <p>这版不追求花哨荧光边框，而是让焦点通过 <strong>顶部融合</strong>、<strong>活动标签高亮</strong>、<strong>pane 明暗对比</strong> 和 <strong>分隔线强调</strong> 自然浮出来。</p>
+</div>
+
+<div class="split">
+  <div class="mockup" data-choice="main-view" onclick="toggleSelect(this)">
+    <div class="mockup-header">主视图 · 三 Pane 工作状态</div>
+    <div class="mockup-body" style="background:linear-gradient(180deg,#08111e,#0d1730 58%,#121530);padding:0;min-height:420px;position:relative;overflow:hidden;">
+      <div style="position:absolute;inset:0;background:radial-gradient(circle at 18% 2%,rgba(97,223,255,.18),transparent 18%),radial-gradient(circle at 82% 10%,rgba(255,107,214,.10),transparent 16%),linear-gradient(180deg,rgba(255,255,255,.025),transparent 12%);"></div>
+
+      <div style="position:relative;height:52px;display:flex;align-items:center;justify-content:space-between;padding:0 14px;border-bottom:1px solid rgba(86,212,255,.16);background:linear-gradient(180deg,rgba(16,24,42,.96),rgba(12,19,34,.88));backdrop-filter:blur(8px);">
+        <div style="display:flex;align-items:center;gap:10px;">
+          <div style="padding:7px 15px;border-radius:999px;background:linear-gradient(180deg,rgba(29,58,98,.98),rgba(17,35,60,.98));border:1px solid rgba(104,230,255,.34);box-shadow:0 0 18px rgba(86,212,255,.16), inset 0 0 0 1px rgba(255,255,255,.04);color:#89ecff;font:600 12px/1 sans-serif;">workspace</div>
+          <div style="padding:7px 13px;border-radius:999px;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.07);color:#90a0bb;font:600 12px/1 sans-serif;">prod-01</div>
+          <div style="padding:7px 13px;border-radius:999px;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.07);color:#90a0bb;font:600 12px/1 sans-serif;">logs</div>
+        </div>
+        <div style="display:flex;align-items:center;gap:12px;color:#8dcfe0;font:600 12px/1 sans-serif;">
+          <span>WSL</span>
+          <span style="opacity:.45;">|</span>
+          <span>~/repo</span>
+          <span style="opacity:.45;">|</span>
+          <span style="color:#78e8ff;">13:00</span>
+        </div>
+      </div>
+
+      <div style="display:grid;grid-template-columns:0.95fr 1.35fr;grid-template-rows:1fr 1fr;min-height:368px;position:relative;">
+        <div style="border-right:1px solid rgba(78,96,146,.22);border-bottom:1px solid rgba(78,96,146,.18);padding:16px 14px;color:#a8b8d7;font-family:'Cascadia Mono','Consolas',monospace;background:linear-gradient(180deg,rgba(14,18,34,.64),rgba(18,18,42,.56));filter:saturate(.85) brightness(.82);">
+          <div style="opacity:.86;">PS C:\Users\97873&gt;</div>
+          <div style="margin-top:12px;opacity:.72;">winget list</div>
+        </div>
+
+        <div style="grid-row:span 2;padding:16px 14px;color:#dce8ff;font-family:'Cascadia Mono','Consolas',monospace;background:linear-gradient(180deg,rgba(20,37,68,.18),rgba(11,19,37,.02));position:relative;box-shadow:inset 0 0 0 1px rgba(126,236,255,.06);">
+          <div style="position:absolute;inset:0;border-left:1px solid rgba(104,228,255,.36);border-right:1px solid rgba(104,228,255,.28);pointer-events:none;"></div>
+          <div style="position:absolute;left:0;right:0;top:0;height:1px;background:linear-gradient(90deg,transparent,rgba(104,228,255,.58),transparent);"></div>
+          <div style="color:#8aeaff;">wsl:~/repo$</div>
+          <div style="margin-top:10px;color:#eef5ff;">nvim wezterm.lua</div>
+          <div style="margin-top:18px;color:#b9c8e6;">-- active pane 的存在感主要来自：</div>
+          <div style="margin-top:8px;color:#dce8ff;">1. 更亮的内容区</div>
+          <div style="margin-top:4px;color:#dce8ff;">2. 轻霓虹 split 分隔线</div>
+          <div style="margin-top:4px;color:#dce8ff;">3. active tab 的玻璃胶囊高亮</div>
+          <div style="margin-top:4px;color:#dce8ff;">4. 更冷更亮的 cursor 锚点</div>
+          <div style="margin-top:22px;color:#74e5ff;">▌</div>
+        </div>
+
+        <div style="border-right:1px solid rgba(78,96,146,.22);padding:16px 14px;color:#aab8d4;font-family:'Cascadia Mono','Consolas',monospace;background:linear-gradient(180deg,rgba(16,19,38,.6),rgba(18,18,44,.58));filter:saturate(.88) brightness(.84);">
+          <div style="opacity:.88;">ssh prod-01</div>
+          <div style="margin-top:12px;opacity:.72;">tail -f app.log</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="mockup" data-choice="focus-detail" onclick="toggleSelect(this)">
+    <div class="mockup-header">焦点细节 · 顶部与 Pane 强化</div>
+    <div class="mockup-body" style="background:linear-gradient(180deg,#0a1220,#12162d);min-height:420px;padding:18px;">
+      <div style="margin-bottom:16px;padding:14px;border-radius:16px;background:linear-gradient(180deg,rgba(16,26,46,.95),rgba(11,19,34,.9));border:1px solid rgba(95,226,255,.18);box-shadow:0 12px 34px rgba(0,0,0,.22);">
+        <div style="font:700 11px/1 sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#8b9ab5;">Top Bar</div>
+        <div style="margin-top:12px;display:flex;gap:10px;align-items:center;">
+          <div style="padding:8px 14px;border-radius:999px;background:linear-gradient(180deg,rgba(28,55,96,.98),rgba(17,35,58,.98));border:1px solid rgba(96,227,255,.34);box-shadow:0 0 16px rgba(86,212,255,.14);color:#89ecff;font:600 12px/1 sans-serif;">Active Tab</div>
+          <div style="padding:8px 12px;border-radius:999px;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.07);color:#8c9ab2;font:600 12px/1 sans-serif;">Hover Tab</div>
+        </div>
+      </div>
+
+      <div style="margin-bottom:16px;padding:14px;border-radius:16px;background:linear-gradient(180deg,rgba(15,18,34,.92),rgba(16,18,39,.9));border:1px solid rgba(255,255,255,.06);">
+        <div style="font:700 11px/1 sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#8b9ab5;">Pane Focus</div>
+        <div style="margin-top:14px;display:grid;grid-template-columns:1fr 1fr;gap:10px;">
+          <div style="padding:12px;border-radius:12px;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.06);color:#97a7c4;font:600 12px/1.4 sans-serif;">Inactive Pane<br><span style="opacity:.7;">更暗、更收敛</span></div>
+          <div style="padding:12px;border-radius:12px;background:linear-gradient(180deg,rgba(22,41,72,.34),rgba(14,23,42,.2));border:1px solid rgba(103,228,255,.24);box-shadow:0 0 18px rgba(86,212,255,.08);color:#dff1ff;font:600 12px/1.4 sans-serif;">Active Pane<br><span style="opacity:.78;">更亮、边界更清晰</span></div>
+        </div>
+      </div>
+
+      <div style="padding:14px;border-radius:16px;background:linear-gradient(180deg,rgba(15,18,34,.92),rgba(16,18,39,.9));border:1px solid rgba(255,255,255,.06);">
+        <div style="font:700 11px/1 sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#8b9ab5;">分隔线与光标</div>
+        <div style="margin-top:12px;color:#c8d7f2;font:600 12px/1.6 sans-serif;">- split 线从“普通分隔线”升级为“轻霓虹焦点线”</div>
+        <div style="color:#c8d7f2;font:600 12px/1.6 sans-serif;">- cursor 变成更冷更亮的焦点锚点</div>
+        <div style="margin-top:10px;font-family:'Cascadia Mono','Consolas',monospace;color:#7deaff;">cursor: ▌</div>
+      </div>
+    </div>
+  </div>
+</div>

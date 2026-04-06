@@ -1,0 +1,100 @@
+<h2>WezTerm 重设计 Showcase</h2>
+<p class="subtitle">这版不再追求“纯净极简”，而是增加设计元素、顶部融合感和更强的未来终端气质。</p>
+
+<div class="cards">
+  <div class="card" data-choice="fusion" onclick="toggleSelect(this)">
+    <div class="card-image">
+      <div class="mockup">
+        <div class="mockup-header">A · Frameless Fusion <span style="opacity:.8">（推荐）</span></div>
+        <div class="mockup-body" style="background:linear-gradient(180deg,#08111f,#0c1630 58%,#10142c);min-height:265px;padding:0;overflow:hidden;position:relative;">
+          <div style="position:absolute;inset:0;background:radial-gradient(circle at 18% 10%,rgba(78,208,255,.22),transparent 24%),radial-gradient(circle at 82% 16%,rgba(255,84,196,.15),transparent 18%),linear-gradient(180deg,rgba(255,255,255,.03),transparent 16%);"></div>
+          <div style="position:relative;height:48px;display:flex;align-items:center;justify-content:space-between;padding:0 14px;border-bottom:1px solid rgba(118,151,255,.18);background:linear-gradient(180deg,rgba(16,26,46,.94),rgba(13,20,38,.82));backdrop-filter:blur(6px);">
+            <div style="display:flex;align-items:center;gap:12px;">
+              <div style="padding:6px 14px;border-radius:999px;background:linear-gradient(180deg,rgba(31,60,100,.96),rgba(18,37,62,.96));border:1px solid rgba(91,223,255,.36);box-shadow:0 0 16px rgba(86,212,255,.18), inset 0 0 0 1px rgba(255,255,255,.05);color:#86e6ff;font:600 12px/1 sans-serif;">WSL · project</div>
+              <div style="padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.07);color:#7d8ca9;font:600 12px/1 sans-serif;">logs</div>
+            </div>
+            <div style="display:flex;align-items:center;gap:10px;color:#8cb7cf;font:600 12px/1 sans-serif;">
+              <span>SSH</span><span style="opacity:.45;">|</span><span>13:00</span>
+            </div>
+          </div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;min-height:217px;">
+            <div style="border-right:1px solid rgba(71,89,139,.28);border-bottom:1px solid rgba(71,89,139,.22);padding:14px;color:#dce8ff;font-family:Consolas,monospace;">PS C:\Users\97873&gt;<span style="color:#74e5ff;">_</span></div>
+            <div style="border-bottom:1px solid rgba(71,89,139,.22);padding:14px;color:#dce8ff;font-family:Consolas,monospace;background:linear-gradient(180deg,rgba(20,38,68,.16),transparent);">wsl:~/repo$<span style="color:#74e5ff;">_</span></div>
+            <div style="border-right:1px solid rgba(71,89,139,.28);padding:14px;color:#dce8ff;font-family:Consolas,monospace;opacity:.9;">tail -f app.log</div>
+            <div style="padding:14px;color:#dce8ff;font-family:Consolas,monospace;">ssh prod-01<span style="color:#74e5ff;">_</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>Frameless Fusion</h3>
+      <p>标签栏与窗体顶部融成一条玻璃带，最像“高级原生终端”。</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="luxe" onclick="toggleSelect(this)">
+    <div class="card-image">
+      <div class="mockup">
+        <div class="mockup-header">B · Console Luxe</div>
+        <div class="mockup-body" style="background:linear-gradient(180deg,#090f1c,#13152a 58%,#171733);min-height:265px;padding:0;overflow:hidden;position:relative;">
+          <div style="position:absolute;inset:0;background:radial-gradient(circle at 15% 18%,rgba(105,82,255,.2),transparent 22%),radial-gradient(circle at 82% 18%,rgba(78,208,255,.16),transparent 20%),linear-gradient(0deg,rgba(255,107,214,.06),transparent 20%);"></div>
+          <div style="position:relative;height:58px;padding:10px 14px 0;border-bottom:1px solid rgba(116,90,255,.24);background:linear-gradient(180deg,rgba(20,17,38,.95),rgba(14,17,32,.92));">
+            <div style="display:flex;justify-content:space-between;align-items:center;color:#b8c1e6;font:600 11px/1 sans-serif;letter-spacing:.12em;text-transform:uppercase;opacity:.82;">
+              <span>WezTerm / Neural Console</span><span>Session 03</span>
+            </div>
+            <div style="display:flex;gap:10px;margin-top:10px;">
+              <div style="padding:8px 14px 10px;border-radius:12px 12px 0 0;background:linear-gradient(180deg,rgba(30,50,92,.95),rgba(16,28,56,.95));border:1px solid rgba(113,220,255,.3);border-bottom:none;color:#91efff;font:600 12px/1 sans-serif;box-shadow:0 -6px 18px rgba(86,212,255,.12);">workspace</div>
+              <div style="padding:8px 14px 10px;border-radius:12px 12px 0 0;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.07);border-bottom:none;color:#8f9bb5;font:600 12px/1 sans-serif;">deploy</div>
+              <div style="padding:8px 14px 10px;border-radius:12px 12px 0 0;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.07);border-bottom:none;color:#8f9bb5;font:600 12px/1 sans-serif;">monitor</div>
+            </div>
+          </div>
+          <div style="min-height:207px;padding:14px;color:#dce8ff;font-family:Consolas,monospace;position:relative;">
+            <div style="position:absolute;left:0;right:0;top:0;height:1px;background:linear-gradient(90deg,transparent,rgba(86,212,255,.55),transparent);"></div>
+            <div style="color:#9ec9ff;">PS C:\Users\97873&gt; <span style="color:#74e5ff;">winget upgrade</span></div>
+            <div style="margin-top:10px;color:#cfd8f1;">More decorative top rail, richer tab silhouettes, higher “console luxury” feel.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>Console Luxe</h3>
+      <p>设计元素更多，标签更有造型感，但会更像“定制工作台”。</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="hud" onclick="toggleSelect(this)">
+    <div class="card-image">
+      <div class="mockup">
+        <div class="mockup-header">C · Mission HUD</div>
+        <div class="mockup-body" style="background:linear-gradient(180deg,#07111d,#0b1730 56%,#12162b);min-height:265px;padding:0;overflow:hidden;position:relative;">
+          <div style="position:absolute;inset:0;background:radial-gradient(circle at 20% 0%,rgba(86,212,255,.2),transparent 20%),linear-gradient(180deg,rgba(255,255,255,.03),transparent 12%),repeating-linear-gradient(90deg,transparent,transparent 48px,rgba(255,255,255,.025) 49px,transparent 50px);"></div>
+          <div style="position:relative;height:54px;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:10px;padding:0 12px;border-bottom:1px solid rgba(84,212,255,.18);background:rgba(9,16,30,.92);">
+            <div style="display:flex;gap:8px;">
+              <div style="padding:6px 10px;border-radius:8px;background:rgba(86,212,255,.08);border:1px solid rgba(86,212,255,.18);color:#7de6ff;font:600 11px/1 sans-serif;">LOCAL</div>
+              <div style="padding:6px 10px;border-radius:8px;background:rgba(255,107,214,.08);border:1px solid rgba(255,107,214,.16);color:#ff98df;font:600 11px/1 sans-serif;">SSH</div>
+            </div>
+            <div style="display:flex;justify-content:center;gap:10px;">
+              <div style="padding:7px 12px;border-radius:8px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07);color:#9db3c9;font:600 12px/1 sans-serif;">build</div>
+              <div style="padding:7px 12px;border-radius:8px;background:linear-gradient(180deg,rgba(17,53,87,.96),rgba(14,33,57,.96));border:1px solid rgba(86,212,255,.28);color:#84e7ff;font:600 12px/1 sans-serif;box-shadow:0 0 16px rgba(86,212,255,.12);">prod-01</div>
+              <div style="padding:7px 12px;border-radius:8px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07);color:#9db3c9;font:600 12px/1 sans-serif;">logs</div>
+            </div>
+            <div style="color:#86c6dd;font:600 12px/1 sans-serif;">13:00 · GPU</div>
+          </div>
+          <div style="min-height:211px;padding:14px;color:#dce8ff;font-family:Consolas,monospace;">
+            <div style="color:#7de6ff;">ssh prod-01</div>
+            <div style="margin-top:10px;color:#ced8f2;">更像飞船控制台，信息密度高，存在感最强。</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>Mission HUD</h3>
+      <p>最有“showcase 感”，但日常使用也最容易显得繁忙。</p>
+    </div>
+  </div>
+</div>
+
+<div class="section" style="margin-top:24px;">
+  <div class="label">建议</div>
+  <p>如果你想兼顾实用和惊艳，我推荐 <strong>A</strong> 做骨架，再吸收一点 <strong>B</strong> 的造型感。这样能把标签页和 Windows 窗体融合起来，同时不至于太花。</p>
+</div>
